@@ -722,3 +722,28 @@
     }
 
 }
+
+body {
+    font-size: 24px;
+}
+
+p,
+li,
+a,
+label,
+input,
+textarea,
+select,
+button,
+.navbar-nav .nav-link {
+    font-size: 24px !important;
+    line-height: 1.5;
+}
+
+.useful_text {
+    font-size: 32px !important;
+}
+
+.catalogue_price {
+    font-size: 26px !important;
+}

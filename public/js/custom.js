@@ -151,7 +151,7 @@ $(function () {
 	-- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- */
 	$.validator.setDefaults( {
 		submitHandler: function () {
-			alert( "submitted!" );
+			alert( "Votre demande a bien été envoyée." );
 		}
 	} );
 	
@@ -168,15 +168,15 @@ $(function () {
 				agree: "required"
 			},
 			messages: {
-				firstname: "Please enter your firstname",
-				email: "Please enter a valid email address",
-				lastname: "Please enter your lastname",
+				firstname: "Veuillez saisir votre prénom.",
+				email: "Veuillez saisir une adresse e-mail valide.",
+				lastname: "Veuillez saisir votre nom.",
 				username: {
-					required: "Please enter a username",
-					minlength: "Your username must consist of at least 2 characters"
+					required: "Veuillez saisir un nom d'utilisateur.",
+					minlength: "Le nom d'utilisateur doit contenir au moins 2 caractères."
 				},
-				message: "Please enter your Message",
-				agree: "Please accept our policy"
+				message: "Veuillez saisir votre message.",
+				agree: "Veuillez accepter notre politique."
 			},
 			errorElement: "div",
 			errorPlacement: function ( error, element ) {
